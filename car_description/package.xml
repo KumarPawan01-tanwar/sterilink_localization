@@ -4,8 +4,9 @@
   <name>car_description</name>
   <version>0.0.0</version>
   <description>urdf and Rviz2 files for autonomous model car.</description>
-  <maintainer email="yan1957m@hs-coburg.de">BRAINCAR</maintainer>
+  <maintainer email="kumar.pawantanwar@gmail.com">Pawan Kumar</maintainer>
   <license>License declaration</license>
+  <author email="yan1957m@hs-coburg.de">BRAINCAR</author>
   <depend>rclpy</depend>
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>
